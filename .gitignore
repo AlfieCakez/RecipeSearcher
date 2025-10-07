@@ -1,0 +1,23 @@
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+
+# Build
+/build/
+/DerivedData/
+
+# CocoaPods
+/Pods/
+
+# Carthage
+/Carthage/Build/
+
+# Swift Package Manager
+/.build/
+
+# macOS
+.DS_Store
